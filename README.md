@@ -14,10 +14,10 @@ A CUDA-capable GPU is **strongly recommended**. The analysis pipeline runs on CP
 
 ### Dataset
 
-The dataset is provided as `dataset.zip`. **Unpack it before running:**
+The dataset is provided as `datasets.zip`. **Unpack it before running:**
 
 ```bash
-unzip dataset.zip
+unzip datasets.zip
 ```
 
 This creates the `datasets/` directory with the expected folder structure:
@@ -34,6 +34,8 @@ datasets/
     └── literature/
         └── all/
 ```
+
+in case nested dir /datasets/datasets is created, please remove one level so its just /datasets
 
 ## Main Notebook
 
