@@ -1,0 +1,30 @@
+datasets\russian\old russian\Chehov-A.P.-Kashtanka 1887.txt,Chehov-A.P.-Kashtanka 1887.txt,,0.3005952537059784,True
+datasets\russian\old russian\derzhavin_chitalagaysie_ody 1866.txt,derzhavin_chitalagaysie_ody 1866.txt,,0.34444448351860046,True
+datasets\russian\old russian\Dostoevskiy-F.M.-Chestnyy-vor 1883.txt,Dostoevskiy-F.M.-Chestnyy-vor 1883.txt,,0.25152626633644104,True
+datasets\russian\old russian\dostoevsky_idiot.txt,dostoevsky_idiot.txt,,0.3613186776638031,True
+datasets\russian\old russian\dostoevsky_prestuplenie_i_nakazanie.pdf.txt,dostoevsky_prestuplenie_i_nakazanie.pdf.txt,,0.31978023052215576,True
+datasets\russian\old russian\Feofan-Prokopovich-.-Kratkaya-povest-o-smerti-Petra-Velikago-Imperatora-i-Samoderzhca-Vserossiyskago 1831 .txt,Feofan-Prokopovich-.-Kratkaya-povest-o-smerti-Petra-Velikago-Imperatora-i-Samoderzhca-Vserossiyskago 1831 .txt,,0.4215618073940277,True
+datasets\russian\old russian\Gogol-N.V.-Vechera-na-hutore-bliz-Dikanki 1903.txt,Gogol-N.V.-Vechera-na-hutore-bliz-Dikanki 1903.txt,,0.3631868362426758,True
+datasets\russian\old russian\nabokov_vozvrashhenie_chorba_1930.pdf.txt,nabokov_vozvrashhenie_chorba_1930.pdf.txt,,0.24475523829460144,True
+datasets\russian\old russian\Pushkin-A.S.-Iz-istorii-pugachevskago-bunta 1878.txt,Pushkin-A.S.-Iz-istorii-pugachevskago-bunta 1878.txt,,0.4572727680206299,True
+datasets\russian\old russian\Pushkin-A.S.-Mysli-na-doroge-Puteshestvie-iz-Moskvy-v-Peterburg 1887.txt,Pushkin-A.S.-Mysli-na-doroge-Puteshestvie-iz-Moskvy-v-Peterburg 1887.txt,,0.3777056336402893,True
+datasets\russian\old russian\sumarokov_artistona 1787.pdf.txt,sumarokov_artistona 1787.pdf.txt,,0.3746032118797302,True
+datasets\russian\old russian\домострой 1902.txt,домострой 1902.txt,,0.37736061215400696,True
+datasets\russian\old russian\Житие Александра невского оригинал.txt,Житие Александра невского оригинал.txt,,0.2441391944885254,True
+datasets\russian\old russian\Из Измарагда оригинал 1400.txt,Из Измарагда оригинал 1400.txt,,0.2400735318660736,True
+datasets\russian\old russian\Повесть о нашествии Тохтамыша оригинал 1382.txt,Повесть о нашествии Тохтамыша оригинал 1382.txt,,0.33097854256629944,True
+datasets\russian\old russian\Сказание о Борисе и Глебе 1115.txt,Сказание о Борисе и Глебе 1115.txt,,0.28224751353263855,True
+datasets\russian\modern\povest-vremennyh-let.txt,povest-vremennyh-let.txt,,0.4987179636955261,False
+datasets\russian\modern\Акунин Яма 2023.txt,Акунин Яма 2023.txt,,0.3990384638309479,False
+datasets\russian\modern\Антон Чехов Рассказы 1887.txt,Антон Чехов Рассказы 1887.txt,,0.48820075392723083,False
+datasets\russian\modern\Беляев голова профессора доуэля 1957.txt,Беляев голова профессора доуэля 1957.txt,,0.45673078298568726,False
+datasets\russian\modern\Война и мир 1928.txt,Война и мир 1928.txt,,0.40934067964553833,False
+datasets\russian\modern\Доктор Живаго 1957.txt,Доктор Живаго 1957.txt,,0.5650599598884583,False
+datasets\russian\modern\Домострой 1990.txt,Домострой 1990.txt,,0.45344793796539307,False
+datasets\russian\modern\ЖИТИЕ АЛЕКСАНДРА НЕВСКОГО 2000.txt,ЖИТИЕ АЛЕКСАНДРА НЕВСКОГО 2000.txt,,0.5422292351722717,False
+datasets\russian\modern\Идиот_modern.txt,Идиот_modern.txt,,0.3973214626312256,False
+datasets\russian\modern\Из Измарагда перевод.txt,Из Измарагда перевод.txt,,0.4761294722557068,False
+datasets\russian\modern\Пелевин generation П 1996.txt,Пелевин generation П 1996.txt,,0.5143589973449707,False
+datasets\russian\modern\Повесть о нашествии Тохтамыша 1998.txt,Повесть о нашествии Тохтамыша 1998.txt,,0.420764684677124,False
+datasets\russian\modern\Сказание о Борисе и Глебе.txt,Сказание о Борисе и Глебе.txt,,0.36717286705970764,False
+datasets\russian\modern\честный вор_modern.txt,честный вор_modern.txt,,0.40000003576278687,False

@@ -1,0 +1,8 @@
+.idea
+$APPDATA
+
+*.bak
+
+*.log
+*.tmp
+*.swp

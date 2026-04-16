@@ -1,0 +1,31 @@
+path,file_name,year,accuracy,is_old_russian
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Chehov-A.P.-Kashtanka 1887.txt,Chekhov-A.P.-Kashtanka-1887.txt,,0.5909091234207153,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\derzhavin_chitalagaysie_ody 1866.txt,Derzhavin-G.R.-Chitalagaysie-ody-1866.txt,,0.4545454680919647,True
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Dostoevskiy-F.M.-Chestnyy-vor 1883.txt,Dostoevsky-F.M.-Chestnyy-vor-1883.txt,,0.260869562625885,True
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\честный вор_modern.txt,Dostoevsky-F.M.-Chestnyy-vor-(modern).txt,,0.40000003576278687,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\dostoevsky_idiot 1890.txt,Dostoevsky-F.M.-Idiot-1890.txt,,0.3478260934352875,True
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\dostoevsky_prestuplenie_i_nakazanie 1866.txt,Dostoevsky-F.M.-Prestuplenie-i-nakazanie-1866.txt,,0.6363636255264282,True
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Feofan-Prokopovich-.-Kratkaya-povest-o-smerti-Petra-Velikago-Imperatora-i-Samoderzhca-Vserossiyskago 1831 .txt,Feofan-Prokopovich-Kratkaya-povest-o-smerti-Petra-Velikago-1831.txt,,0.52173912525177,True
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Gogol-N.V.-Vechera-na-hutore-bliz-Dikanki 1903.txt,Gogol-N.V.-Vechera-na-hutore-bliz-Dikanki-1903.txt,,0.47999998927116394,True
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\nabokov_vozvrashhenie_chorba 1930.txt,Nabokov-V.V.-Vozvrashchenie-Chorba-1930.txt,,0.6000000238418579,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Pushkin-A.S.-Iz-istorii-pugachevskago-bunta 1878.txt,Pushkin-A.S.-Iz-istorii-pugachevskago-bunta-1878.txt,,0.6086956858634949,True
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Pushkin-A.S.-Mysli-na-doroge-Puteshestvie-iz-Moskvy-v-Peterburg 1887.txt,Pushkin-A.S.-Puteshestvie-iz-Moskvy-v-Peterburg-1887.txt,,0.5,True
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\sumarokov_artistona 1787.pdf.txt,Sumarokov-A.P.-Artistona-1787.txt,,0.40909093618392944,True
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Акунин Яма 2023.txt,Akunin-B.-Yama-2023.txt,,0.6538462042808533,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Антон Чехов Рассказы 1887.txt,Chekhov-A.P.-Rasskazy-1887.txt,,0.5666667222976685,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Беляев голова профессора доуэля 1957.txt,Belyaev-A.R.-Golova-professora-Douelya-1957.txt,,0.47999998927116394,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Война и мир 1928.txt,Tolstoy-L.N.-Voyna-i-mir-1928.txt,,0.7000000476837158,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Доктор Живаго 1957.txt,Pasternak-B.L.-Doktor-Zhivago-1957.txt,,0.5185185074806213,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\домострой 1902.txt,Domostroy-1902.txt,,0.4285714626312256,True
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Домострой 1990.txt,Domostroy-1990-(modern).txt,,0.5625,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\ЖИТИЕ АЛЕКСАНДРА НЕВСКОГО 2000.txt,Zhitie-Aleksandra-Nevskogo-2000-(modern).txt,,0.4838709533214569,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Житие Александра невского оригинал.txt,Zhitie-Aleksandra-Nevskogo-(original).txt,,0.37037038803100586,True
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Идиот_modern.txt,Dostoevsky-F.M.-Idiot-(modern).txt,,0.5,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Из Измарагда оригинал 1400.txt,Iz-Izmaragda-1400-(original).txt,,0.40740740299224854,True
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Из Измарагда перевод.txt,Iz-Izmaragda-(modern-translation).txt,,0.4193548262119293,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Пелевин generation П 1996.txt,Pelevin-V.O.-Generation-P-1996.txt,,0.5185185074806213,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Повесть временных лет 1113.txt,Povest-vremennykh-let-1113-(original).txt,,0.3461538553237915,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Повесть о нашествии Тохтамыша 1998.txt,Povest-o-nashestvii-Tokhtamysha-1998-(modern).txt,,0.6206896305084229,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Повесть о нашествии Тохтамыша оригинал 1382.txt,Povest-o-nashestvii-Tokhtamysha-1382-(original).txt,,0.25,True
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Сказание о Борисе и Глебе 1115.txt,Skazanie-o-Borise-i-Glebe-1115-(original).txt,,0.4761904776096344,True
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\all\Сказание о Борисе и Глебе.txt,Skazanie-o-Borise-i-Glebe-(modern).txt,,0.6896551847457886,False

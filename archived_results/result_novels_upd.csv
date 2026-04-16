@@ -1,0 +1,246 @@
+,path,name,score,correct,total,year,sentences length,poem
+0,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\A Christmas Carol in Prose Being a Ghost Story of Christmas 1843.txt,A Christmas Carol in Prose Being a Ghost Story of Christmas 1843.txt,0.4095905989385898,2161,5276,1843.0,1945,False
+1,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\A dolls house 1879.txt,A dolls house 1879.txt,0.326476033737914,1587,4861,1879.0,5200,True
+2,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\A Knight of the Air 1895.txt,A Knight of the Air 1895.txt,0.3600171232876712,4205,11680,1895.0,1913,False
+3,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\A lady in distress 1928.txt,A lady in distress 1928.txt,0.3369134765390615,5615,16666,1928.0,6365,False
+4,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\a modest proposal 1729.txt,a modest proposal 1729.txt,0.3264604810996563,190,582,1729.0,71,False
+5,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\An apology for poetry 1595.txt,An apology for poetry 1595.txt,0.24551201011378,971,3955,1595.0,493,False
+6,"C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Chaucer's Works, Volume 4 — The Canterbury Tales by Geoffrey Chaucer 1390.txt","Chaucer's Works, Volume 4 — The Canterbury Tales by Geoffrey Chaucer 1390.txt",0.09851362367102,5680,57657,1390.0,23045,False
+7,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Frankenstein 1818.txt,Frankenstein 1818.txt,0.3790917016723468,4783,12617,1818.0,3081,False
+8,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Little Women 1868.txt,Little Women 1868.txt,0.4189482205325393,14491,34589,1868.0,9170,False
+9,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Macbeth 1623.txt,Macbeth 1623.txt,0.2095380029806259,703,3355,1623.0,3382,True
+10,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Moby Dick 1851.txt,Moby Dick 1851.txt,0.2883699841305826,11448,39699,1851.0,9063,False
+11,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\paradise lost 1667.txt,paradise lost 1667.txt,0.1260529849835185,2065,16382,1667.0,1603,False
+12,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Phillip Sidney Poems 1595.txt,Phillip Sidney Poems 1595.txt,0.1311953352769679,180,1372,1595.0,1322,True
+13,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Pride and Prejudice 1813.txt,Pride and Prejudice 1813.txt,0.372201577086921,8213,22066,1813.0,4795,False
+14,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Robinson Crusoe 1719.txt,Robinson Crusoe 1719.txt,0.3987141545055618,7814,19598,1719.0,2219,False
+15,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\S King Finders Keepers.txt,S King Finders Keepers.txt,0.3936473947180585,8824,22416,2015.0,8914,False
+16,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Sir Gawayne and the Green Knight 1399.txt,Sir Gawayne and the Green Knight 1399.txt,0.1670468122081025,1538,9207,1399.0,1468,False
+17,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The Big-Town Round-Up 1920.txt,The Big-Town Round-Up 1920.txt,0.4425388449135151,6038,13644,1920.0,6814,False
+18,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\the blue castle 1926.txt,the blue castle 1926.txt,0.345054945054945,4553,13195,1926.0,5299,False
+19,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The devil is an ass 1631.txt,The devil is an ass 1631.txt,0.1608057871998392,3201,19906,1631.0,15484,True
+20,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The female quixote 1752.txt,The female quixote 1752.txt,0.358021732182806,8962,25032,1752.0,4141,False
+21,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The Forme of Cury A Roll of Ancient English Cookery Compiled 1390.txt,The Forme of Cury A Roll of Ancient English Cookery Compiled 1390.txt,0.1596005606166783,1822,11416,1390.0,11633,False
+22,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The Great Gatsby 1925.txt,The Great Gatsby 1925.txt,0.3997803404722679,3640,9105,1925.0,2439,False
+23,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The Picture of Dorian Gray 1890.txt,The Picture of Dorian Gray 1890.txt,0.4114880995442379,5688,13823,1890.0,5544,False
+24,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\THE PILGRIM'S PROGRESS 1678.txt,THE PILGRIM'S PROGRESS 1678.txt,0.3541874875074955,3544,10006,1678.0,3153,False
+25,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\домострой 1902.txt,домострой 1902.txt,0.1985735735735735,2116,10656,1902.0,1745,False
+26,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Домострой 1990.txt,Домострой 1990.txt,0.2134850836351095,2476,11598,1990.0,1986,False
+27,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Из Измарагда оригинал.txt,Из Измарагда оригинал.txt,0.1290322580645161,92,713,,188,False
+28,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Из Измарагда перевод.txt,Из Измарагда перевод.txt,0.2590163934426229,158,610,,187,False
+29,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Повесть о нашествии Тохтамыша оригинал 1382.txt,Повесть о нашествии Тохтамыша оригинал 1382.txt,0.1528735632183908,133,870,1580.0,143,False
+30,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Повесть о нашествии Тохтамыша.txt,Повесть о нашествии Тохтамыша.txt,0.293103448275862,170,580,1980.0,145,False
+31,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Житие Александра невского оригинал.txt,Житие Александра невского оригинал.txt,0.1869436201780415,126,674,1480.0,133,False
+32,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\ЖИТИЕ АЛЕКСАНДРА НЕВСКОГО.txt,ЖИТИЕ АЛЕКСАНДРА НЕВСКОГО.txt,0.3119834710743802,151,484,1950.0,135,False
+33,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Повесть временных лет.txt,Повесть временных лет.txt,0.141185076810534,386,2734,,549,False
+34,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Сказание о Борисе и Глебе 1115.txt,Сказание о Борисе и Глебе 1115.txt,0.110126582278481,174,1580,1115.0,287,False
+35,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Сказание о Борисе и Глебе.txt,Сказание о Борисе и Глебе.txt,0.2729064039408867,277,1015,,295,False
+36,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Chehov-A.P.-Kashtanka 1887.txt,Chehov-A.P.-Kashtanka 1887.txt,0.2333510921683537,438,1877,1887.0,494,False
+37,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\derzhavin_chitalagaysie_ody 1866.txt,derzhavin_chitalagaysie_ody 1866.txt,0.1673740053050398,631,3770,1866.0,1131,False
+38,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Dostoevskiy-F.M.-Chestnyy-vor1 883.txt,Dostoevskiy-F.M.-Chestnyy-vor1 883.txt,0.1833213515456506,255,1391,1883.0,563,False
+39,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\dostoevsky_idiot.pdf.txt,dostoevsky_idiot.pdf.txt,0.2051520685537683,11683,56948,1900.0,13731,False
+40,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\dostoevsky_prestuplenie_i_nakazanie.pdf.txt,dostoevsky_prestuplenie_i_nakazanie.pdf.txt,0.2038358885233691,9852,48333,1900.0,13931,False
+41,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Feofan-Prokopovich-.-Kratkaya-povest-o-smerti-Petra-Velikago-Imperatora-i-Samoderzhca-Vserossiyskago 1831 .txt,Feofan-Prokopovich-.-Kratkaya-povest-o-smerti-Petra-Velikago-Imperatora-i-Samoderzhca-Vserossiyskago 1831 .txt,0.1837475565484501,658,3581,1900.0,743,False
+42,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Gogol-N.V.-Vechera-na-hutore-bliz-Dikanki 1903.txt,Gogol-N.V.-Vechera-na-hutore-bliz-Dikanki 1903.txt,0.1964662740304478,3536,17998,1903.0,4638,False
+43,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\nabokov_vozvrashhenie_chorba_1930.pdf.txt,nabokov_vozvrashhenie_chorba_1930.pdf.txt,0.2062156897467681,2329,11294,1930.0,2964,False
+44,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Pushkin-A.S.-Iz-istorii-pugachevskago-bunta 1878.txt,Pushkin-A.S.-Iz-istorii-pugachevskago-bunta 1878.txt,0.2379661016949152,351,1475,1878.0,375,False
+45,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Pushkin-A.S.-Mysli-na-doroge-Puteshestvie-iz-Moskvy-v-Peterburg 1887.txt,Pushkin-A.S.-Mysli-na-doroge-Puteshestvie-iz-Moskvy-v-Peterburg 1887.txt,0.2001053185887309,760,3798,1887.0,950,False
+46,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\sumarokov_artistona 1787.pdf.txt,sumarokov_artistona 1787.pdf.txt,0.1396412240590925,397,2843,1787.0,1194,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Chehov-A.P.-Kashtanka 1887.txt,Chehov-A.P.-Kashtanka 1887.txt,0.23335109216835376,438,1877,1887,494,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\derzhavin_chitalagaysie_ody 1866.txt,derzhavin_chitalagaysie_ody 1866.txt,0.1673740053050398,631,3770,1866,1131,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Dostoevskiy-F.M.-Chestnyy-vor1 883.txt,Dostoevskiy-F.M.-Chestnyy-vor1 883.txt,0.1833213515456506,255,1391,,563,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\dostoevsky_idiot.pdf.txt,dostoevsky_idiot.pdf.txt,0.20515206855376836,11683,56948,,13731,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\dostoevsky_prestuplenie_i_nakazanie.pdf.txt,dostoevsky_prestuplenie_i_nakazanie.pdf.txt,0.20383588852336912,9852,48333,,13931,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Feofan-Prokopovich-.-Kratkaya-povest-o-smerti-Petra-Velikago-Imperatora-i-Samoderzhca-Vserossiyskago 1831 .txt,Feofan-Prokopovich-.-Kratkaya-povest-o-smerti-Petra-Velikago-Imperatora-i-Samoderzhca-Vserossiyskago 1831 .txt,0.18374755654845015,658,3581,1831,743,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Gogol-N.V.-Vechera-na-hutore-bliz-Dikanki 1903.txt,Gogol-N.V.-Vechera-na-hutore-bliz-Dikanki 1903.txt,0.19646627403044783,3536,17998,1903,4638,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\nabokov_vozvrashhenie_chorba_1930.pdf.txt,nabokov_vozvrashhenie_chorba_1930.pdf.txt,0.20621568974676818,2329,11294,,2964,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Pushkin-A.S.-Iz-istorii-pugachevskago-bunta 1878.txt,Pushkin-A.S.-Iz-istorii-pugachevskago-bunta 1878.txt,0.23796610169491525,351,1475,1878,375,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Pushkin-A.S.-Mysli-na-doroge-Puteshestvie-iz-Moskvy-v-Peterburg 1887.txt,Pushkin-A.S.-Mysli-na-doroge-Puteshestvie-iz-Moskvy-v-Peterburg 1887.txt,0.2001053185887309,760,3798,1887,950,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\sumarokov_artistona 1787.pdf.txt,sumarokov_artistona 1787.pdf.txt,0.13964122405909252,397,2843,1787,1194,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\new\Акунин Яма 2023.txt,Акунин Яма 2023.txt,0.2846740638002774,821,2884,2023,1490,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\new\Беляев голова профессора доуэля 1957.txt,Беляев голова профессора доуэля 1957.txt,0.3262087840479604,2503,7673,1957,4155,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\new\Доктор Живаго 1957.txt,Доктор Живаго 1957.txt,0.28176100628930817,896,3180,1957,1282,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\new\Пелевин generation П 1996.txt,Пелевин generation П 1996.txt,0.32284040995607616,441,1366,1996,508,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11000.txt,11000.txt,0.405222194325885,1614,3983,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11003.txt,11003.txt,0.45216680294358136,553,1223,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11004.txt,11004.txt,0.4816414686825054,669,1389,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11005.txt,11005.txt,0.4522184300341297,530,1172,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11006.txt,11006.txt,0.2905405405405405,129,444,,156,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11007.txt,11007.txt,0.3838187702265372,593,1545,,336,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11010.txt,11010.txt,0.344106463878327,1448,4208,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11019.txt,11019.txt,0.4379993053143453,1261,2879,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11023.txt,11023.txt,0.36507936507936506,161,441,,119,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11033.txt,11033.txt,0.4253075571177504,242,569,,189,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11038.txt,11038.txt,0.16442048517520216,793,4823,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11082.txt,11082.txt,0.40879290397223295,1060,2593,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11125.txt,11125.txt,0.408801831595014,1607,3931,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11130.txt,11130.txt,0.24076704545454544,339,1408,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11136.txt,11136.txt,0.3653504880212955,1647,4508,,506,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11153.txt,11153.txt,0.40155228758169936,983,2448,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11212.txt,11212.txt,0.4159454497770784,1586,3813,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11214.txt,11214.txt,0.42198233562315995,1290,3057,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11224.txt,11224.txt,0.38587073223105,1797,4657,,708,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11242.txt,11242.txt,0.376588267099216,1393,3699,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11246.txt,11246.txt,0.33545454545454545,738,2200,,478,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11250.txt,11250.txt,0.3910298279991291,1796,4593,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11253.txt,11253.txt,0.37801476620180474,2304,6095,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11254.txt,11254.txt,0.2823741007194245,1099,3892,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11255.txt,11255.txt,0.345679012345679,588,1701,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11261.txt,11261.txt,0.0,0,6,,3,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11262.txt,11262.txt,0.4,2,5,,3,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11265.txt,11265.txt,0.34071000461041956,739,2169,,689,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11274.txt,11274.txt,0.3382963988919668,977,2888,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11280.txt,11280.txt,0.40915512856739195,1448,3539,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11290.txt,11290.txt,0.4161392405063291,1315,3160,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11319.txt,11319.txt,0.3790931989924433,1204,3176,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11352.txt,11352.txt,0.39445300462249616,1280,3245,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11369.txt,11369.txt,0.3247549019607843,795,2448,,516,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11406.txt,11406.txt,0.33386902370429894,831,2489,,546,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11411.txt,11411.txt,0.34940255459414915,848,2427,,508,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11420.txt,11420.txt,0.24562798092209856,309,1258,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11421.txt,11421.txt,0.3753546817997568,926,2467,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11422.txt,11422.txt,0.37821297429620565,618,1634,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11427.txt,11427.txt,0.3947237431557989,1586,4018,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11452.txt,11452.txt,0.4473049074818986,1112,2486,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11455.txt,11455.txt,0.37943752881512216,823,2169,,462,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11459.txt,11459.txt,0.3577623590633131,825,2306,,506,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11485.txt,11485.txt,0.452353616532721,394,871,,284,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11488.txt,11488.txt,0.28230004732607666,1193,4226,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11489.txt,11489.txt,0.3489208633093525,1455,4170,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11496.txt,11496.txt,0.32296179598267033,820,2539,,439,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11506.txt,11506.txt,0.42092198581560286,1187,2820,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11516.txt,11516.txt,0.3546901172529313,847,2388,,469,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11525.txt,11525.txt,0.38400900900900903,1023,2664,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11544.txt,11544.txt,0.403787416004887,661,1637,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11545.txt,11545.txt,0.34820177487155535,1491,4282,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11550.txt,11550.txt,0.41496598639455784,610,1470,,386,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11552.txt,11552.txt,0.40522036799315364,947,2337,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11558.txt,11558.txt,0.2848689771766695,1011,3549,,793,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11561.txt,11561.txt,0.37333333333333335,1624,4350,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11576.txt,11576.txt,0.2541634640020497,992,3903,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11583.txt,11583.txt,0.41718889883616833,932,2234,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11585.txt,11585.txt,0.43655536028119507,1242,2845,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11595.txt,11595.txt,0.44819819819819817,1194,2664,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11600.txt,11600.txt,0.3848434925864909,2336,6070,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11613.txt,11613.txt,0.35615829257447756,801,2249,,495,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11614.txt,11614.txt,0.460093896713615,980,2130,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11627.txt,11627.txt,0.33407848981619476,1345,4026,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11633.txt,11633.txt,0.3037332366799565,838,2759,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11637.txt,11637.txt,0.35766990291262135,921,2575,,549,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11648.txt,11648.txt,0.42068334350213543,1379,3278,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11649.txt,11649.txt,0.4195421933720533,1228,2927,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11653.txt,11653.txt,0.3387096774193548,861,2542,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11658.txt,11658.txt,0.3159021406727829,1033,3270,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11681.txt,11681.txt,0.470666078517865,1067,2267,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11709.txt,11709.txt,0.3780281690140845,671,1775,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11713.txt,11713.txt,0.3704088704088704,1069,2886,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11716.txt,11716.txt,0.4187092421857432,1862,4447,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11717.txt,11717.txt,0.3649656818860042,1223,3351,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11722.txt,11722.txt,0.32991803278688525,161,488,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11761.txt,11761.txt,0.40151017728168087,1223,3046,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11772.txt,11772.txt,0.39037433155080214,1825,4675,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11800.txt,11800.txt,0.1553323029366306,201,1294,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11808.txt,11808.txt,0.1462663587374904,190,1299,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11809.txt,11809.txt,0.15707762557077626,172,1095,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11810.txt,11810.txt,0.14627887082976904,171,1169,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11812.txt,11812.txt,0.14018691588785046,165,1177,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11813.txt,11813.txt,0.15664845173041894,172,1098,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11814.txt,11814.txt,0.15934065934065933,174,1092,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11816.txt,11816.txt,0.15504587155963304,169,1090,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11817.txt,11817.txt,0.13875598086124402,145,1045,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11818.txt,11818.txt,0.1610320284697509,181,1124,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11819.txt,11819.txt,0.14965397923875431,173,1156,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11820.txt,11820.txt,0.1638418079096045,174,1062,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11821.txt,11821.txt,0.15527950310559005,175,1127,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11822.txt,11822.txt,0.15789473684210525,186,1178,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11823.txt,11823.txt,0.16115351993214588,190,1179,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11825.txt,11825.txt,0.15213675213675212,178,1170,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11826.txt,11826.txt,0.1525,183,1200,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11835.txt,11835.txt,0.1662551440329218,202,1215,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11837.txt,11837.txt,0.18251928020565553,213,1167,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11839.txt,11839.txt,0.17387616624257846,205,1179,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11841.txt,11841.txt,0.1593554162936437,178,1117,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11843.txt,11843.txt,0.17579505300353357,199,1132,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11845.txt,11845.txt,0.17298797409805736,187,1081,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11847.txt,11847.txt,0.1537037037037037,166,1080,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11857.txt,11857.txt,0.22933011466505734,760,3314,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11859.txt,11859.txt,0.4352047277332208,1031,2369,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11866.txt,11866.txt,0.379401833092137,1573,4146,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11906.txt,11906.txt,0.4008438818565401,1425,3555,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11907.txt,11907.txt,0.3314500941619586,704,2124,,691,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11909.txt,11909.txt,0.4789915966386555,798,1666,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11910.txt,11910.txt,0.3912855910267472,907,2318,,782,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11917.txt,11917.txt,0.3911368015414258,1624,4152,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11919.txt,11919.txt,0.3385714285714286,711,2100,,712,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11920.txt,11920.txt,0.3708714683645046,932,2513,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11923.txt,11923.txt,0.3508410573292139,1022,2913,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11924.txt,11924.txt,0.39769329346433147,931,2341,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11926.txt,11926.txt,0.3594489883770986,835,2323,,499,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11938.txt,11938.txt,0.4597333333333333,1724,3750,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11941.txt,11941.txt,0.4278728606356968,1225,2863,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11942.txt,11942.txt,0.39843984398439847,1328,3333,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11943.txt,11943.txt,0.38303735456215554,1251,3266,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11944.txt,11944.txt,0.4108503505028955,1348,3281,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11953.txt,11953.txt,0.38735961242017175,1759,4541,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11954.txt,11954.txt,0.3663081060315021,1907,5206,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11956.txt,11956.txt,0.35803037275655775,1556,4346,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11958.txt,11958.txt,0.3062774890043982,766,2501,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11978.txt,11978.txt,0.46638297872340423,1096,2350,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11980.txt,11980.txt,0.3949579831932773,940,2380,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11990.txt,11990.txt,0.3174815807099799,474,1493,,312,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11991.txt,11991.txt,0.4198375374091492,982,2339,,719,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11993.txt,11993.txt,0.35720303285593935,2120,5935,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11994.txt,11994.txt,0.3184858867678251,1952,6129,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11995.txt,11995.txt,0.3489593099568723,1861,5333,,782,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\use\11996.txt,11996.txt,0.3437251787132645,1731,5036,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1100.txt,1100.txt,0.04656862745098039,266,5712,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1120.txt,1120.txt,0.07655502392344497,112,1463,,152,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1180.txt,1180.txt,0.3096425602660017,2235,7218,,683,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1200.txt,1200.txt,0.09928179129700042,470,4734,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1215.txt,1215.txt,0.3188167625308135,3492,10953,,435,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1220.txt,1220.txt,0.05443548387096774,27,496,,125,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1300.txt,1300.txt,0.14619098712446352,1090,7456,,668,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1350.txt,1350.txt,0.08299914934986025,683,8229,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1354.txt,1354.txt,0.18032786885245902,11,61,,2,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1381.txt,1381.txt,0.095908111988514,668,6965,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1386.txt,1386.txt,0.09526044110746129,812,8524,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1387.txt,1387.txt,0.08792034566973511,468,5323,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1390.txt,1390.txt,0.07533210021859761,448,5947,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1394.txt,1394.txt,0.08158906450234943,191,2341,,243,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1395.txt,1395.txt,0.12366548042704627,834,6744,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1400.txt,1400.txt,0.1112302331814527,830,7462,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1476.txt,1476.txt,0.0924140821458508,441,4772,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1531.txt,1531.txt,0.10519057171514544,839,7976,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1550.txt,1550.txt,0.11759705298951545,415,3529,,610,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1584.txt,1584.txt,0.22702702702702704,42,185,,22,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1587.txt,1587.txt,0.14065040650406505,346,2460,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1589.txt,1589.txt,0.14022608916550236,1104,7873,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1591.txt,1591.txt,0.14276464875364195,441,3089,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1592.txt,1592.txt,0.14461791290057519,352,2434,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1596.txt,1596.txt,0.12610504420176807,485,3846,,529,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1598.txt,1598.txt,0.13341346153846154,444,3328,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1599.txt,1599.txt,0.1503706318390399,426,2833,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1601.txt,1601.txt,0.16888045540796964,534,3162,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1605.txt,1605.txt,0.1600312256049961,410,2562,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1606.txt,1606.txt,0.13344384583506008,322,2413,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1607.txt,1607.txt,0.17908438061041293,399,2228,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1611.txt,1611.txt,0.16555661274976213,348,2102,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1623.txt,1623.txt,0.1941340782122905,556,2864,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1631.txt,1631.txt,0.20859444941808417,466,2234,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1675.txt,1675.txt,0.287929589270746,687,2386,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1678.txt,1678.txt,0.16062683643486778,492,3063,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1682.txt,1682.txt,0.31531322505800463,1359,4310,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1687.txt,1687.txt,0.29168278529980657,754,2585,,766,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1690.txt,1690.txt,0.23499491353001017,231,983,,175,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1721.txt,1721.txt,0.36650821944939593,3701,10098,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1729.txt,1729.txt,0.30567781690140844,1389,4544,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1734.txt,1734.txt,0.33059548254620125,2415,7305,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1738.txt,1738.txt,0.17025862068965517,158,928,,146,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1747.txt,1747.txt,0.35884636716583473,647,1803,,394,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1764.txt,1764.txt,0.3536977491961415,220,622,,139,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1765.txt,1765.txt,0.34429065743944637,597,1734,,346,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1768.txt,1768.txt,0.3159509202453988,2060,6520,,800,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1788.txt,1788.txt,0.25925925925925924,56,216,,72,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\old english\1793.txt,1793.txt,0.27764127764127766,226,814,,256,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\test\11232.txt,11232.txt,0.0,0,30,1900,30,False
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\dutch\De Scheepsjongens van Bontekoe.txt,De Scheepsjongens van Bontekoe.txt,0.08299041093268512,4336,52247,,12308,False

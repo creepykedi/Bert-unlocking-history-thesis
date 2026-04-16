@@ -1,0 +1,26 @@
+,file_name,accuracy,correct,total,year,sentences length,is_poem_formated,,average prediction precision,notes
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\An apology for poetry 1595.txt,An apology for poetry 1595.txt,0.05384859,170,3157,1595,452,FALSE,17 cen,0.07502768,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Phillip Sidney Poems 1595.txt,Phillip Sidney Poems 1595.txt,0.076460481,89,1164,1595,1070,TRUE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Macbeth 1623.txt,Macbeth 1623.txt,0.113092825,279,2467,1623,2274,TRUE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The devil is an ass 1631.txt,The devil is an ass 1631.txt,0.088099149,1180,13394,1631,15484,TRUE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\paradise lost 1667.txt,paradise lost 1667.txt,0.042652503,530,12426,1667,1408,FALSE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\THE PILGRIM'S PROGRESS 1678.txt,THE PILGRIM'S PROGRESS 1678.txt,0.076012533,655,8617,1678,2198,FALSE,18 cen ,0.096183837,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Robinson Crusoe 1719.txt,Robinson Crusoe 1719.txt,0.093656922,1698,18130,1719,2267,FALSE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\a modest proposal 1729.txt,a modest proposal 1729.txt,0.133144476,141,1059,1729,290,FALSE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The female quixote 1752.txt,The female quixote 1752.txt,0.061750113,1369,22170,1752,3614,FALSE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Pride and Prejudice 1813.txt,Pride and Prejudice 1813.txt,0.111274793,2115,19007,1813,6087,FALSE,19 cen,0.109801018,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Frankenstein 1818.txt,Frankenstein 1818.txt,0.13768624,1571,11410,1818,3146,FALSE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\A Christmas Carol in Prose Being a Ghost Story of Christmas 1843.txt,A Christmas Carol in Prose Being a Ghost Story of Christmas 1843.txt,0.101446238,484,4771,1843,1642,FALSE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Moby Dick 1851.txt,Moby Dick 1851.txt,0.081112865,2621,32313,1851,8190,FALSE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Little Women 1868.txt,Little Women 1868.txt,0.075461399,2212,29313,1868,8482,FALSE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\A dolls house 1879.txt,A dolls house 1879.txt,0.128868595,508,3942,1879,5200,TRUE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The Picture of Dorian Gray 1890.txt,The Picture of Dorian Gray 1890.txt,0.170148523,2085,12254,1890,6023,FALSE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\A Knight of the Air 1895.txt,A Knight of the Air 1895.txt,0.072409488,754,10413,1895,2998,FALSE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The Big-Town Round-Up 1920.txt,The Big-Town Round-Up 1920.txt,0.180700995,2088,11555,1920,6222,FALSE,20-21 cen,0.155331882,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The Great Gatsby 1925.txt,The Great Gatsby 1925.txt,0.12991453,988,7605,1925,3324,FALSE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\the blue castle 1926.txt,the blue castle 1926.txt,0.170308123,1824,10710,1926,5810,FALSE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\S King Finders Keepers.txt,S King Finders Keepers.txt,0.14040388,2649,18867,2015,9184,FALSE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\A lady in distress 1928.txt,A lady in distress 1928.txt,0.113713862,1534,13490,1928,7448,FALSE,,,
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Sir Gawayne and the Green Knight 1399.txt,Sir Gawayne and the Green Knight 1399.txt,0.037186898,193,5190,1399,1698,FALSE,14 century,0.043055997,middle english
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The Forme of Cury A Roll of Ancient English Cookery Compiled 1390.txt,The Forme of Cury A Roll of Ancient English Cookery Compiled 1390.txt,0.058081824,433,7455,1390,14207,FALSE,,,"middle english"""
+C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Chaucer's Works,"Chaucer's Works, Volume 4 — The Canterbury Tales by Geoffrey Chaucer 1390.txt",0.033899269,1192,35163,1390,27354,FALSE,,,"middle english"""

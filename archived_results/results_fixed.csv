@@ -1,0 +1,48 @@
+,path,name,score,correct,total,year,sentences length,poem
+0,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\A Christmas Carol in Prose Being a Ghost Story of Christmas 1843.txt,A Christmas Carol in Prose Being a Ghost Story of Christmas 1843.txt,0.4095905989385898,2161,5276,1843.0,1945,False
+1,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\A dolls house 1879.txt,A dolls house 1879.txt,0.326476033737914,1587,4861,1879.0,5200,True
+2,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\A Knight of the Air 1895.txt,A Knight of the Air 1895.txt,0.3600171232876712,4205,11680,1895.0,1913,False
+3,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\A lady in distress 1928.txt,A lady in distress 1928.txt,0.3369134765390615,5615,16666,1928.0,6365,False
+4,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\a modest proposal 1729.txt,a modest proposal 1729.txt,0.3264604810996563,190,582,1729.0,71,False
+5,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\An apology for poetry 1595.txt,An apology for poetry 1595.txt,0.24551201011378,971,3955,1595.0,493,False
+6,"C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Chaucer's Works, Volume 4 — The Canterbury Tales by Geoffrey Chaucer 1390.txt","Chaucer's Works, Volume 4 — The Canterbury Tales by Geoffrey Chaucer 1390.txt",0.09851362367102,5680,57657,1390.0,23045,False
+7,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Frankenstein 1818.txt,Frankenstein 1818.txt,0.3790917016723468,4783,12617,1818.0,3081,False
+8,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Little Women 1868.txt,Little Women 1868.txt,0.4189482205325393,14491,34589,1868.0,9170,False
+9,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Macbeth 1623.txt,Macbeth 1623.txt,0.2095380029806259,703,3355,1623.0,3382,True
+10,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Moby Dick 1851.txt,Moby Dick 1851.txt,0.2883699841305826,11448,39699,1851.0,9063,False
+11,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\paradise lost 1667.txt,paradise lost 1667.txt,0.1260529849835185,2065,16382,1667.0,1603,False
+12,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Phillip Sidney Poems 1595.txt,Phillip Sidney Poems 1595.txt,0.1311953352769679,180,1372,1595.0,1322,True
+13,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Pride and Prejudice 1813.txt,Pride and Prejudice 1813.txt,0.372201577086921,8213,22066,1813.0,4795,False
+14,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Robinson Crusoe 1719.txt,Robinson Crusoe 1719.txt,0.3987141545055618,7814,19598,1719.0,2219,False
+15,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\S King Finders Keepers.txt,S King Finders Keepers.txt,0.3936473947180585,8824,22416,2015.0,8914,False
+16,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\Sir Gawayne and the Green Knight 1399.txt,Sir Gawayne and the Green Knight 1399.txt,0.1670468122081025,1538,9207,1399.0,1468,False
+17,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The Big-Town Round-Up 1920.txt,The Big-Town Round-Up 1920.txt,0.4425388449135151,6038,13644,1920.0,6814,False
+18,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\the blue castle 1926.txt,the blue castle 1926.txt,0.345054945054945,4553,13195,1926.0,5299,False
+19,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The devil is an ass 1631.txt,The devil is an ass 1631.txt,0.1608057871998392,3201,19906,1631.0,15484,True
+20,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The female quixote 1752.txt,The female quixote 1752.txt,0.358021732182806,8962,25032,1752.0,4141,False
+21,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The Forme of Cury A Roll of Ancient English Cookery Compiled 1390.txt,The Forme of Cury A Roll of Ancient English Cookery Compiled 1390.txt,0.1596005606166783,1822,11416,1390.0,11633,False
+22,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The Great Gatsby 1925.txt,The Great Gatsby 1925.txt,0.3997803404722679,3640,9105,1925.0,2439,False
+23,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\The Picture of Dorian Gray 1890.txt,The Picture of Dorian Gray 1890.txt,0.4114880995442379,5688,13823,1890.0,5544,False
+24,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\english\literature\THE PILGRIM'S PROGRESS 1678.txt,THE PILGRIM'S PROGRESS 1678.txt,0.3541874875074955,3544,10006,1678.0,3153,False
+25,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\домострой 1902.txt,домострой 1902.txt,0.1985735735735735,2116,10656,1902.0,1745,False
+26,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Домострой 1990.txt,Домострой 1990.txt,0.2134850836351095,2476,11598,1990.0,1986,False
+27,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Из Измарагда оригинал.txt,Из Измарагда оригинал.txt,0.1290322580645161,92,713,,188,False
+28,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Из Измарагда перевод.txt,Из Измарагда перевод.txt,0.2590163934426229,158,610,,187,False
+29,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Повесть о нашествии Тохтамыша оригинал 1382.txt,Повесть о нашествии Тохтамыша оригинал 1382.txt,0.1528735632183908,133,870,1580.0,143,False
+30,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Повесть о нашествии Тохтамыша.txt,Повесть о нашествии Тохтамыша.txt,0.293103448275862,170,580,1980.0,145,False
+31,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Житие Александра невского оригинал.txt,Житие Александра невского оригинал.txt,0.1869436201780415,126,674,1480.0,133,False
+32,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\ЖИТИЕ АЛЕКСАНДРА НЕВСКОГО.txt,ЖИТИЕ АЛЕКСАНДРА НЕВСКОГО.txt,0.3119834710743802,151,484,1950.0,135,False
+33,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Повесть временных лет.txt,Повесть временных лет.txt,0.141185076810534,386,2734,,549,False
+34,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Сказание о Борисе и Глебе 1115.txt,Сказание о Борисе и Глебе 1115.txt,0.110126582278481,174,1580,1115.0,287,False
+35,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\literature\Сказание о Борисе и Глебе.txt,Сказание о Борисе и Глебе.txt,0.2729064039408867,277,1015,,295,False
+36,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Chehov-A.P.-Kashtanka 1887.txt,Chehov-A.P.-Kashtanka 1887.txt,0.2333510921683537,438,1877,1887.0,494,False
+37,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\derzhavin_chitalagaysie_ody 1866.txt,derzhavin_chitalagaysie_ody 1866.txt,0.1673740053050398,631,3770,1866.0,1131,False
+38,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Dostoevskiy-F.M.-Chestnyy-vor1 883.txt,Dostoevskiy-F.M.-Chestnyy-vor1 883.txt,0.1833213515456506,255,1391,1883.0,563,False
+39,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\dostoevsky_idiot.pdf.txt,dostoevsky_idiot.pdf.txt,0.2051520685537683,11683,56948,1900.0,13731,False
+40,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\dostoevsky_prestuplenie_i_nakazanie.pdf.txt,dostoevsky_prestuplenie_i_nakazanie.pdf.txt,0.2038358885233691,9852,48333,1900.0,13931,False
+41,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Feofan-Prokopovich-.-Kratkaya-povest-o-smerti-Petra-Velikago-Imperatora-i-Samoderzhca-Vserossiyskago 1831 .txt,Feofan-Prokopovich-.-Kratkaya-povest-o-smerti-Petra-Velikago-Imperatora-i-Samoderzhca-Vserossiyskago 1831 .txt,0.1837475565484501,658,3581,1900.0,743,False
+42,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Gogol-N.V.-Vechera-na-hutore-bliz-Dikanki 1903.txt,Gogol-N.V.-Vechera-na-hutore-bliz-Dikanki 1903.txt,0.1964662740304478,3536,17998,1903.0,4638,False
+43,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\nabokov_vozvrashhenie_chorba_1930.pdf.txt,nabokov_vozvrashhenie_chorba_1930.pdf.txt,0.2062156897467681,2329,11294,1930.0,2964,False
+44,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Pushkin-A.S.-Iz-istorii-pugachevskago-bunta 1878.txt,Pushkin-A.S.-Iz-istorii-pugachevskago-bunta 1878.txt,0.2379661016949152,351,1475,1878.0,375,False
+45,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\Pushkin-A.S.-Mysli-na-doroge-Puteshestvie-iz-Moskvy-v-Peterburg 1887.txt,Pushkin-A.S.-Mysli-na-doroge-Puteshestvie-iz-Moskvy-v-Peterburg 1887.txt,0.2001053185887309,760,3798,1887.0,950,False
+46,C:\Users\Evgeny\Desktop\nova\research paper\datatsets\russian\old russian\sumarokov_artistona 1787.pdf.txt,sumarokov_artistona 1787.pdf.txt,0.1396412240590925,397,2843,1787.0,1194,False
